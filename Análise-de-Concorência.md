@@ -1,6 +1,6 @@
 # 🔍 Análise de Concorrência – Ecologic Smoke
 
-![Banner Concorrência](https://placehold.co/1200x300/png?text=Analise+de+Concorrencia)
+<img width="100%" height="auto" alt="banner concorrentes" src="https://github.com/user-attachments/assets/f492c281-cc41-4400-bc10-4423f3f6f091" />
 
 A análise de concorrência avaliou plataformas utilizadas pelo público-alvo da Ecologic Smoke, com foco em identificar padrões de usabilidade, funcionalidades relevantes e oportunidades de diferenciação.  
 Interfaces analisadas incluem e-commerces headshop, lojas de lifestyle e plataformas de kits personalizados.
