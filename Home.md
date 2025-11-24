@@ -1,7 +1,7 @@
 # 🌿 Projeto de Interface Humano-Computador (IHC)
 ## 📱 Ecologic Smoke – Plataforma Digital Interativa
 
-![Banner Placeholder](https://placehold.co/1200x300/png?text=Banner+Ecologic+Smoke)
+![Banner Placeholder](https://github.com/Guilherme-ReisSouza/Ecologic-SMK-FEI/blob/main/Imagens%20site/banner%201.png)
 
 ---
 
@@ -129,3 +129,4 @@ A tabela abaixo funciona perfeitamente no GitHub Wiki.
 
 ---
 
+![Banner final](https://github.com/Guilherme-ReisSouza/Ecologic-SMK-FEI/blob/main/Imagens%20site/final.png)
